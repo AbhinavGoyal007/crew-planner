@@ -1,0 +1,4 @@
+{"plans": [
+  {"snapshot": "base", "selected": ["D1"], "uncovered": [], "status": "COMPLETE"},
+  {"snapshot": "F2-lands-late", "selected": ["D2", "D3"], "uncovered": [], "status": "COMPLETE"}
+]}

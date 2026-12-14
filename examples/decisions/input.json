@@ -1,0 +1,15 @@
+{
+  "legs": [
+    {"id": "F1", "origin": "A", "destination": "B", "depart": 0, "arrive": 25},
+    {"id": "F2", "origin": "B", "destination": "C", "depart": 40, "arrive": 60},
+    {"id": "F3", "origin": "C", "destination": "A", "depart": 75, "arrive": 88}
+  ],
+  "proposals": {
+    "D1": ["F1", "F2", "F3"],
+    "D2": ["F1", "F2"],
+    "D3": ["F3"]
+  },
+  "updates": [
+    {"name": "F2-lands-late", "leg": "F2", "depart": 40, "arrive": 65}
+  ]
+}
